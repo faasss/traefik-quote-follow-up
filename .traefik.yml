@@ -1,0 +1,9 @@
+displayName: Quote Follow-Up Dates
+type: middleware
+import: github.com/faasss/traefik-quote-follow-up
+summary: 'Adds Day 2, Day 5 and Day 9 follow-up dates for a sent quote as response headers, and serves the three follow-up messages as plain text on a configured path.'
+testData:
+  quoteDate: '2026-12-18'
+  clientName: 'Alex'
+  projectName: 'Logo refresh'
+  path: '/quote-follow-up'
